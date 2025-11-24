@@ -1,10 +1,10 @@
 
 export default function StudyIntroduction() {
   return (
-    <section className="py-24 bg-muted/10 text-center" id="study-introduction">
+    <section className="pt-12 pb-24 bg-muted/10 text-center" id="study-introduction">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-8">
+          <div className="text-center mb-16">
             <p className="font-serif text-lg text-muted-foreground">
               By: George Joseph, Yi Rong Hoo, Qiao Wang, Esther Greenwood and Rick Johnston
             </p>
