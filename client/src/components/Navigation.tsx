@@ -16,10 +16,8 @@ export default function Navigation() {
     { id: 'global-data-coverage', label: 'Data Coverage' },
     { id: 'smdw-criteria', label: 'SMDW Framework' },
     { id: 'regional-focus', label: 'Regional Analysis' },
-    { id: 'policy-implications', label: 'Policy Solutions' },
-    { id: 'data-to-action', label: 'Implementation' },
-    { id: 'beyond-water', label: 'Integrated WASH' },
-    { id: 'call-to-action', label: 'Take Action' }
+    { id: 'country-diagnostics', label: 'Country Diagnostics' },
+    { id: 'policy-implications', label: 'Policy Solutions' }
   ];
 
   useEffect(() => {

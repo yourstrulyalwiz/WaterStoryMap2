@@ -8,8 +8,6 @@ import SMDWCriteria from '@/components/SMDWCriteria';
 import RegionalFocus from '@/components/RegionalFocus';
 import CountryDiagnostics from '@/components/CountryDiagnostics';
 import PolicyImplications from '@/components/PolicyImplications';
-import DataToAction from '@/components/DataToAction';
-import CallToAction from '@/components/CallToAction';
 
 export default function StoryMap() {
   const [selectedCountry, setSelectedCountry] = useState<string>('drc');
@@ -78,13 +76,6 @@ export default function StoryMap() {
 
       {/* Policy Implications */}
       <PolicyImplications />
-
-      {/* Data to Action */}
-      <DataToAction />
-
-
-      {/* Call to Action */}
-      <CallToAction />
     </div>
   );
 }
