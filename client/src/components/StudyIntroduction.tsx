@@ -4,6 +4,12 @@ export default function StudyIntroduction() {
     <section className="py-24 bg-muted/10 text-center" id="study-introduction">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto">
+          <div className="text-center mb-8">
+            <p className="font-serif text-lg text-muted-foreground">
+              By: George Joseph, Yi Rong Hoo, Qiao Wang, Esther Greenwood and Rick Johnston
+            </p>
+          </div>
+          
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-serif font-bold mb-6">New Science Study on Safely Managed Water</h2>
           </div>
