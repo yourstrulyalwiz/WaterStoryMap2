@@ -6,7 +6,7 @@ export default function StudyIntroduction() {
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-16">
             <p className="font-serif text-lg text-muted-foreground">
-              By: George Joseph, Yi Rong Hoo, Qiao Wang, Esther Greenwood and Rick Johnston
+              By George Joseph, Yi Rong Hoo, Qiao Wang, Esther Greenwood and Rick Johnston
             </p>
           </div>
           
